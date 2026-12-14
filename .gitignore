@@ -2,3 +2,7 @@
 node_modules
 
 
+
+# Cookies saved by cURL
+cookies*.txt
+*.cookies
